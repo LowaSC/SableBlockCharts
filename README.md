@@ -6,9 +6,9 @@ Track loaded Sable builds on JourneyMap's fullscreen map and minimap. Zoom in to
 
 ## Install
 
-1. Use Minecraft 1.21.1 with Java 21 and NeoForge 21.1.x. The tested loader is 21.1.268.
+1. Use Minecraft 1.21.1 with Java 21 and NeoForge 21.1.228 or newer in the 21.1 series. The tested loader is 21.1.268.
 2. Install [Sable 2.0.7](https://modrinth.com/mod/sable/version/vmXpTRHT) and [JourneyMap 6.0.11](https://modrinth.com/mod/journeymap/version/qolm27Hq) for NeoForge. Follow the dependency instructions for each.
-3. Put `SableBlockCharts-0.2.0+mc1.21.1-neoforge.jar` in your client's `mods` folder. Remove older copies of Sable Block Charts first. The server does not need this add-on.
+3. Download [`SableBlockCharts-0.2.0+mc1.21.1-neoforge.jar`](https://github.com/LowaSC/SableBlockCharts/releases/download/v0.2.0/SableBlockCharts-0.2.0%2Bmc1.21.1-neoforge.jar) and put it in your client's `mods` folder. Remove older copies of Sable Block Charts first. The server does not need this add-on.
 
 [Create 6.0.10](https://modrinth.com/mod/create/version/UjX6dr61) and [Create: Copycats+ 3.0.11](https://modrinth.com/mod/copycats/version/zLlVJXf0) enable material sampling for supported copycat blocks. They are optional at runtime. Add-ons that build vehicles can have their own requirements.
 
